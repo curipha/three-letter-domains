@@ -2,4 +2,4 @@ module three-letter-domains
 
 go 1.27
 
-require cloud.google.com/go/firestore v1.29.2
+require cloud.google.com/go/firestore v1.30.0
